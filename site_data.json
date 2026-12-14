@@ -1,0 +1,134 @@
+{
+  "tagline": "Modern dental care in downtown Vancouver",
+  "hero_headline": "Your smile, perfected with advanced Vancouver dentistry",
+  "hero_subtext": "Experience compassionate and comprehensive dental care right in the heart of West Georgia Street. We combine state-of-the-art technology with a gentle touch to keep your smile healthy.",
+  "about_headline": "Why Vancouver Clients Trust Aria Dental Studio",
+  "about_text": "Conveniently located at 1030 West Georgia Street, Aria Dental Studio is dedicated to delivering exceptional dental health and cosmetic transformations. Our experienced clinical team utilizes cutting-edge dental technology to ensure every procedure is comfortable, precise, and tailored to your unique needs. We take pride in serving the vibrant Vancouver community with modern, patient-first dental care.",
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years in Vancouver, BC"
+    },
+    {
+      "value": "480+",
+      "label": "Clients Served"
+    },
+    {
+      "value": "\u2605",
+      "label": "Client Rating"
+    }
+  ],
+  "offerings": [
+    {
+      "title": "Comprehensive Dental Exam & Cleaning",
+      "category": "Preventive Care",
+      "price": "C$185",
+      "description": "Thorough professional cleaning and periodontal checkup to maintain optimal oral health. Includes digital imaging and personalized hygiene recommendations."
+    },
+    {
+      "title": "Zoom! Professional Teeth Whitening",
+      "category": "Cosmetic Dentistry",
+      "price": "C$550",
+      "description": "Brighten your smile by several shades in just one hour with our advanced in-office whitening system. Safe, effective, and designed for minimal sensitivity."
+    },
+    {
+      "title": "Custom Porcelain Veneers",
+      "category": "Restorative & Cosmetic",
+      "price": "C$1,200",
+      "description": "Transform chipped, stained, or misaligned teeth with ultra-thin, durable porcelain veneers. Crafted for a natural look that seamlessly blends with your smile."
+    },
+    {
+      "title": "Invisalign Clear Aligners",
+      "category": "Orthodontics",
+      "price": "Custom / Consultation",
+      "description": "Straighten your teeth discreetly and comfortably using custom-molded removable clear aligners. Enjoy a stunning smile without the hassle of traditional metal braces."
+    }
+  ],
+  "showcase": [
+    {
+      "title": "Complete Smile Makeover",
+      "tag": "Veneers & Whitening",
+      "subtitle": "Full aesthetic rehabilitation for a radiant, confident Vancouver smile.",
+      "image": "https://pixabay.com/get/gd1369cef656d2ee85588c49f62941c26ee1331dff34ccba9226f3dabe772180ec36bf5d60a1a7dfc20c36ccfc0248e9fa07f72af8b41fb078dde306b4450a96f_1280.jpg"
+    },
+    {
+      "title": "Gap Closure & Alignment",
+      "tag": "Invisalign",
+      "subtitle": "Corrected spacing and bite alignment over a 9-month treatment plan.",
+      "image": "https://pixabay.com/get/gfe42eeb3db1ff67d738e94d1a20add72238ea4d90eae8154974be4df9da6d258b01b4ff6b985ce14b728966febf1606caf23c459658d180c392d251048df5f53_1280.jpg"
+    },
+    {
+      "title": "Stain Removal & Whitening",
+      "tag": "Zoom! Whitening",
+      "subtitle": "Eliminated deep coffee and tea staining in a single 60-minute session.",
+      "image": "https://pixabay.com/get/g35d3ad94b497cb710664761cb627e5250351582cb9018d5de7089e9c0149303da62b034a4be603dfeaf5466ddd669c43e418dd7cdc5874b3404e164d82351d0c_1280.jpg"
+    },
+    {
+      "title": "Restorative Crown & Bridge",
+      "tag": "Restorative",
+      "subtitle": "Replaced damaged molars with high-durability porcelain crowns.",
+      "image": "https://pixabay.com/get/g9b92317b2412c3507c2964149c84847cb419d8ab6595098e88828a691b76ca588d193639090df406645d228daf0763424908172819e100e45b2f29af588ccf01_1280.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Chloe MacIntyre",
+      "role": "Graphic Designer",
+      "quote": "Aria Dental Studio made getting veneers an absolute breeze. The downtown Vancouver clinic is stunning, and the staff made me feel completely at ease."
+    },
+    {
+      "author": "Liam Vance",
+      "role": "Software Engineer",
+      "quote": "Best dental clinic I've been to in BC! Professional, highly skilled dentists, and I never have to wait long for my appointments."
+    },
+    {
+      "author": "Sophie Laurent",
+      "role": "Marketing Consultant",
+      "quote": "I did my Zoom whitening here before my wedding and the results blew me away. Highly recommend their cosmetic services!"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you accept direct billing to insurance plans in BC?",
+      "a": "Yes, we submit claims directly to most major Canadian dental insurance providers on your behalf to make your visit seamless."
+    },
+    {
+      "q": "Where is your clinic located in Vancouver?",
+      "a": "We are conveniently located at 203-1030 West Georgia Street, right in downtown Vancouver, easily accessible by transit and major roadways."
+    },
+    {
+      "q": "How do I schedule an initial consultation?",
+      "a": "You can book your appointment online through our website, send us an email at Info@ariadental.com, or call us directly at +1 604-568-8686."
+    }
+  ],
+  "translations_alt": {
+    "tagline": "Soins dentaires modernes au centre-ville de Vancouver",
+    "hero_headline": "Votre sourire, parfait gr\u00e2ce \u00e0 la dentisterie moderne de Vancouver",
+    "hero_subtext": "D\u00e9couvrez des soins dentaires empreints de compassion et de professionnalisme en plein c\u0153ur de la rue West Georgia. Nous combinons des technologies de pointe et une approche d\u00e9licate pour pr\u00e9server votre sant\u00e9 bucco-dentaire.",
+    "about_headline": "Pourquoi les clients de Vancouver font confiance \u00e0 Aria Dental Studio",
+    "about_text": "Id\u00e9alement situ\u00e9 au 1030 West Georgia Street, Aria Dental Studio s'engage \u00e0 offrir des soins dentaires exceptionnels et des transformations esth\u00e9tiques remarquables. Notre \u00e9quipe clinique exp\u00e9riment\u00e9e utilise des technologies de pointe pour garantir que chaque intervention soit confortable, pr\u00e9cise et adapt\u00e9e \u00e0 vos besoins. Nous sommes fiers d'offrir \u00e0 la communaut\u00e9 de Vancouver des soins dentaires modernes ax\u00e9s sur le patient.",
+    "offerings_title": "Services et Traitements Principaux",
+    "showcase_title": "Transformations Avant et Apr\u00e8s",
+    "cta_book": "R\u00e9server une consultation"
+  },
+  "business_name": "Aria Dental Studio",
+  "category": "Dentist",
+  "city": "Vancouver, BC",
+  "country": "Canada",
+  "phone": "+1 604-568-8686",
+  "email": "Info@ariadental.com",
+  "address": "203-1030 West Georgia Street, Vancouver, BC, Canada",
+  "currency": "CAD",
+  "currency_symbol": "C$",
+  "hero_image": "https://pixabay.com/get/g1669dbd6a443c109008e831213db04f80ac0f508f9815fc38329681de60ea900c24181a29fec35819863779245602f6f6dabedb55e66f6f988f47b434283f996_1280.jpg",
+  "about_image": "https://pixabay.com/get/g4aa9469cbdc06772eff06d02b04cb9e0f8cdd7db83ff7341869e43a820fd1ac35966a11a9378185fde07206fe29bc3d252a5e62fee7b2914176f1f69a4e86b5a_1280.jpg",
+  "promo_video": "https://cdn.pixabay.com/video/2019/03/11/21936-322869299_medium.mp4",
+  "offerings_title": "Core Services & Treatments",
+  "showcase_title": "Before & After Transformations",
+  "lang_alt": {
+    "enabled": true,
+    "code": "FR",
+    "name": "French",
+    "rtl": false
+  }
+}

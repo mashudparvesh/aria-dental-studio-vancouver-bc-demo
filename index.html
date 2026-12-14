@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aria Dental Studio | Modern Dentist in Vancouver, BC</title>
+    
+    <!-- CRITICAL CSS FIX for AOS horizontal scrollbar -->
+    <style>
+        html, body { overflow-x: hidden; max-width: 100%; }
+    </style>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        alabaster: '#f8faf9',
+                        forest: '#064e3b',
+                        emeraldAccent: '#10b981',
+                        darkForest: '#022c22',
+                        borderGray: '#e2e8f0'
+                    },
+                    fontFamily: {
+                        display: ['"Bebas Neue"', 'sans-serif'],
+                        body: ['"DM Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="bg-alabaster text-darkForest font-body antialiased selection:bg-emeraldAccent selection:text-white">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-alabaster/90 backdrop-blur-md border-b border-borderGray transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-forest flex items-center justify-center text-white font-display text-2xl rounded-none transition-transform group-hover:scale-105">A</div>
+                <div>
+                    <span class="font-display tracking-widest text-2xl text-darkForest block leading-none" data-field="business_name">Aria Dental Studio</span>
+                    <span class="text-xs text-emeraldAccent tracking-wider uppercase font-semibold" data-field="city">Vancouver, BC</span>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-6">
+                <a href="admin.html" class="text-xs font-bold uppercase tracking-wider px-3 py-1.5 border border-borderGray hover:border-forest transition-colors rounded-none">Owner Admin Panel</a>
+                <button id="lang-toggle" class="text-xs font-bold uppercase tracking-wider px-3 py-1.5 border border-borderGray hover:border-forest transition-colors rounded-none">
+                    EN / FR
+                </button>
+                <button id="menu-btn" class="flex items-center gap-2 px-4 py-2 bg-forest text-white rounded-none hover:bg-darkForest transition-colors">
+                    <span class="text-sm font-semibold tracking-wider uppercase">Menu</span>
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fullscreen Drawer Menu -->
+    <div id="drawer-menu" class="fixed inset-0 bg-darkForest/95 z-50 transform translate-x-full transition-transform duration-500 flex flex-col justify-between p-8 lg:p-16">
+        <div class="flex justify-between items-center">
+            <span class="font-display text-3xl text-alabaster tracking-wider">Aria Dental Studio</span>
+            <button id="menu-close" class="w-12 h-12 rounded-none border border-white/20 text-white flex items-center justify-center hover:bg-white/10 transition-colors">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-4 text-center my-auto">
+            <a href="#hero" class="drawer-link font-display text-4xl lg:text-6xl text-alabaster hover:text-emeraldAccent transition-colors">Home</a>
+            <a href="#calculator" class="drawer-link font-display text-4xl lg:text-6xl text-alabaster hover:text-emeraldAccent transition-colors">CDCP & Cost Estimator</a>
+            <a href="#services" class="drawer-link font-display text-4xl lg:text-6xl text-alabaster hover:text-emeraldAccent transition-colors">Services & Pricing</a>
+            <a href="#transformations" class="drawer-link font-display text-4xl lg:text-6xl text-alabaster hover:text-emeraldAccent transition-colors">Before & After</a>
+            <a href="#team" class="drawer-link font-display text-4xl lg:text-6xl text-alabaster hover:text-emeraldAccent transition-colors">Meet Our Team</a>
+            <a href="#booking" class="drawer-link font-display text-4xl lg:text-6xl text-alabaster hover:text-emeraldAccent transition-colors">Contact & Booking</a>
+        </nav>
+        <div class="flex flex-col lg:flex-row justify-between items-center gap-4 text-sm text-alabaster/70 border-t border-white/10 pt-6">
+            <span data-field="address">203-1030 West Georgia Street, Vancouver, BC, Canada</span>
+            <span data-field="phone">+1 604-568-8686</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-[90vh] flex items-center py-12 px-6">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Vertical Index Label & Text Content -->
+            <div class="lg:col-span-6 flex gap-8 items-start" data-aos="fade-right">
+                <div class="hidden sm:flex flex-col items-center gap-4 text-xs font-mono uppercase tracking-widest text-emeraldAccent pt-2">
+                    <span>01</span>
+                    <div class="w-px h-24 bg-borderGray"></div>
+                    <span>VANCOUVER</span>
+                </div>
+                <div>
+                    <span class="inline-block px-3 py-1 bg-emeraldAccent/10 text-emeraldAccent text-xs font-semibold tracking-widest uppercase mb-4 rounded-none" data-field="tagline">Modern dental care in downtown Vancouver</span>
+                    <h1 class="font-display text-5xl lg:text-7xl leading-none text-darkForest mb-6" data-field="hero_headline">Your smile, perfected with advanced Vancouver dentistry</h1>
+                    <p class="text-lg text-darkForest/80 mb-8 leading-relaxed" data-field="hero_subtext">Experience compassionate and comprehensive dental care right in the heart of West Georgia Street. We combine state-of-the-art technology with a gentle touch to keep your smile healthy.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#booking" data-i18n="cta_book" class="px-8 py-4 bg-forest text-white font-semibold rounded-none hover:bg-emeraldAccent transition-colors duration-300">Request Consultation</a>
+                        <a href="#calculator" class="px-8 py-4 border border-borderGray hover:border-forest text-darkForest font-semibold rounded-none transition-colors duration-300">Calculate CDCP Savings</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Photo Container -->
+            <div class="lg:col-span-6 relative" data-aos="fade-left">
+                <div class="relative border border-borderGray p-2 bg-white">
+                    <div class="overflow-hidden aspect-[3/4] relative">
+                        <img id="hero-img" src="https://pixabay.com/get/g1669dbd6a443c109008e831213db04f80ac0f508f9815fc38329681de60ea900c24181a29fec35819863779245602f6f6dabedb55e66f6f988f47b434283f996_1280.jpg" alt="Vancouver Dental Clinic" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105 rounded-none">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-forest text-white p-6 hidden sm:block border border-white/20 shadow-xl">
+                        <span class="font-display text-4xl block">12+</span>
+                        <span class="text-xs uppercase tracking-wider text-emeraldAccent">Years in Downtown Vancouver</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="border-y border-borderGray bg-white py-12">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center" id="stats-row" data-aos="fade-up">
+            <!-- Dynamically populated stats -->
+        </div>
+    </section>
+
+    <!-- CUSTOM WOW WIDGET: Vancouver Smile Investment & CDCP Coverage Estimator -->
+    <section id="calculator" class="py-24 px-6 bg-alabaster relative">
+        <div class="max-w-5xl mx-auto border border-borderGray bg-white p-8 lg:p-12 shadow-sm rounded-none" data-aos="fade-up">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Interactive Tool</span>
+                <h2 class="font-display text-4xl lg:text-5xl text-darkForest mb-4">Vancouver Smile Investment & CDCP Coverage Estimator</h2>
+                <p class="text-darkForest/70 text-sm">Select your dental treatment, choose your coverage tier or private insurer, and instantly calculate your estimated out-of-pocket CAD costs and monthly financing options.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Controls Column -->
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-2">1. Select Treatment / Service</label>
+                        <select id="calc-treatment" class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors font-medium">
+                            <option value="185">Comprehensive Dental Exam & Cleaning (C$185)</option>
+                            <option value="550">Zoom! Professional Teeth Whitening (C$550)</option>
+                            <option value="1200">Custom Porcelain Veneers (Per tooth) (C$1,200)</option>
+                            <option value="4500">Invisalign Clear Aligners (Full Course) (C$4,500)</option>
+                            <option value="2500">Single Dental Implant Package (C$2,500)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-2">2. Select Insurance / CDCP Tier</label>
+                        <select id="calc-insurance" class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors font-medium">
+                            <option value="0.0">No Insurance / Private Pay (0% coverage)</option>
+                            <option value="0.40">Canadian Dental Care Plan (CDCP) - Tier 1 (40% Co-pay/Covered)</option>
+                            <option value="0.60">Canadian Dental Care Plan (CDCP) - Tier 2 (60% Covered)</option>
+                            <option value="1.00">Canadian Dental Care Plan (CDCP) - Tier 3 (100% Covered)</option>
+                            <option value="0.80">Private Insurance (Sun Life / Blue Cross / Manulife - 80%)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-2">3. Financing Term (DentalCard)</label>
+                        <select id="calc-months" class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors font-medium">
+                            <option value="1">Pay in Full (1 Month)</option>
+                            <option value="6">6 Months 0% Interest Plan</option>
+                            <option value="12">12 Months Low-Interest Plan</option>
+                            <option value="24">24 Months Extended Plan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Results Output Column -->
+                <div class="bg-forest text-alabaster p-8 flex flex-col justify-between border border-forest">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent block mb-1">Instant Estimate Summary</span>
+                        <h3 class="font-display text-3xl mb-6">Your Estimated Breakdown</h3>
+                        
+                        <div class="space-y-4 border-b border-white/10 pb-6 mb-6">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm opacity-80">Standard Fee:</span>
+                                <span id="out-standard" class="font-mono text-lg font-semibold">C$185</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm opacity-80">Insurance / CDCP Subsidy:</span>
+                                <span id="out-subsidy" class="font-mono text-lg text-emeraldAccent font-semibold">-C$0</span>
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <span class="text-xs uppercase tracking-wider opacity-80 block mb-1">Estimated Out-of-Pocket (CAD)</span>
+                            <div id="out-total" class="font-display text-5xl text-emeraldAccent">C$185</div>
+                        </div>
+
+                        <div class="bg-white/5 p-4 border border-white/10">
+                            <span class="text-xs uppercase tracking-wider block mb-1 opacity-80">Monthly Financing Breakdown</span>
+                            <div id="out-monthly" class="font-mono text-2xl font-bold">C$185.00 /mo</div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/10 text-xs opacity-70 flex items-center justify-between">
+                        <span>Direct Electronic Billing Supported</span>
+                        <a href="#booking" class="text-emeraldAccent underline hover:text-white font-semibold">Book Consultation &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services & Treatments -->
+    <section id="services" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Clinical Excellence</span>
+                    <h2 class="font-display text-4xl lg:text-5xl text-darkForest" data-field="offerings_title">Core Services & Treatments</h2>
+                </div>
+                <!-- Offering Filters -->
+                <div id="offering-filters" class="flex flex-wrap gap-2">
+                    <button class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-forest text-white rounded-none transition-colors filter-btn active" data-filter="all">All Services</button>
+                    <button class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-alabaster text-darkForest border border-borderGray hover:border-forest rounded-none transition-colors filter-btn" data-filter="Preventive Care">Preventive</button>
+                    <button class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-alabaster text-darkForest border border-borderGray hover:border-forest rounded-none transition-colors filter-btn" data-filter="Cosmetic Dentistry">Cosmetic</button>
+                    <button class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-alabaster text-darkForest border border-borderGray hover:border-forest rounded-none transition-colors filter-btn" data-filter="Restorative & Cosmetic">Restorative</button>
+                    <button class="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-alabaster text-darkForest border border-borderGray hover:border-forest rounded-none transition-colors filter-btn" data-filter="Orthodontics">Orthodontics</button>
+                </div>
+            </div>
+
+            <!-- Offerings Grid -->
+            <div id="offerings-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8" data-aos="fade-up">
+                <!-- Populated by templates -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Video Showcase Section -->
+    <section class="py-24 px-6 bg-alabaster border-y border-borderGray">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6" data-aos="fade-right">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Our Vancouver Studio</span>
+                <h2 class="font-display text-4xl lg:text-5xl text-darkForest mb-6" data-field="about_headline">Why Vancouver Clients Trust Aria Dental Studio</h2>
+                <p class="text-darkForest/80 mb-8 leading-relaxed" data-field="about_text">Conveniently located at 1030 West Georgia Street, Aria Dental Studio is dedicated to delivering exceptional dental health and cosmetic transformations. Our experienced clinical team utilizes cutting-edge dental technology to ensure every procedure is comfortable, precise, and tailored to your unique needs.</p>
+                
+                <div class="grid grid-cols-2 gap-6 pt-6 border-t border-borderGray">
+                    <div>
+                        <span class="font-display text-3xl text-forest block mb-1">100%</span>
+                        <span class="text-xs text-darkForest/70 uppercase tracking-wider">Digital Workflow</span>
+                    </div>
+                    <div>
+                        <span class="font-display text-3xl text-forest block mb-1">Direct</span>
+                        <span class="text-xs text-darkForest/70 uppercase tracking-wider">Insurance Billing</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-6" data-aos="fade-left">
+                <div class="border border-borderGray p-2 bg-white">
+                    <div class="aspect-[16/9] overflow-hidden relative">
+                        <img id="about-img" src="https://pixabay.com/get/g4aa9469cbdc06772eff06d02b04cb9e0f8cdd7db83ff7341869e43a820fd1ac35966a11a9378185fde07206fe29bc3d252a5e62fee7b2914176f1f69a4e86b5a_1280.jpg" alt="About Aria Dental Studio" class="w-full h-full object-cover rounded-none">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Transformations -->
+    <section id="transformations" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Real Results</span>
+                <h2 class="font-display text-4xl lg:text-5xl text-darkForest mb-4" data-field="showcase_title">Before & After Transformations</h2>
+                <p class="text-darkForest/70 text-sm">Explore real patient smiles achieved at our downtown Vancouver clinic.</p>
+            </div>
+
+            <!-- Showcase Grid -->
+            <div id="showcase-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" data-aos="fade-up">
+                <!-- Populated by templates -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Dental Team -->
+    <section id="team" class="py-24 px-6 bg-alabaster border-t border-borderGray">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Expert Clinicians</span>
+                <h2 class="font-display text-4xl lg:text-5xl text-darkForest mb-4">Meet Our Dental Team</h2>
+                <p class="text-darkForest/70 text-sm">Dedicated dental professionals committed to your oral health and confidence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" data-aos="fade-up">
+                <div class="border border-borderGray bg-white p-2 group">
+                    <div class="aspect-[3/4] overflow-hidden mb-4 relative">
+                        <img src="https://pixabay.com/get/g4aa9469cbdc06772eff06d02b04cb9e0f8cdd7db83ff7341869e43a820fd1ac35966a11a9378185fde07206fe29bc3d252a5e62fee7b2914176f1f69a4e86b5a_1280.jpg" alt="Dr. Aria Sterling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-2xl text-darkForest">Dr. Aria Sterling, DDS</h3>
+                        <span class="text-xs text-emeraldAccent font-semibold uppercase tracking-wider block mb-2">Lead Cosmetic Dentist</span>
+                        <p class="text-xs text-darkForest/70">UBC Dentistry graduate with over 12 years of specialized experience in smile makeovers and restorative implantology.</p>
+                    </div>
+                </div>
+
+                <div class="border border-borderGray bg-white p-2 group">
+                    <div class="aspect-[3/4] overflow-hidden mb-4 relative">
+                        <img src="https://pixabay.com/get/gd1369cef656d2ee85588c49f62941c26ee1331dff34ccba9226f3dabe772180ec36bf5d60a1a7dfc20c36ccfc0248e9fa07f72af8b41fb078dde306b4450a96f_1280.jpg" alt="Dr. Julian Chen" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-2xl text-darkForest">Dr. Julian Chen, DMD</h3>
+                        <span class="text-xs text-emeraldAccent font-semibold uppercase tracking-wider block mb-2">Orthodontic Specialist</span>
+                        <p class="text-xs text-darkForest/70">Passionate about aligning smiles comfortably with Invisalign and modern orthodontic technologies in Vancouver.</p>
+                    </div>
+                </div>
+
+                <div class="border border-borderGray bg-white p-2 group">
+                    <div class="aspect-[3/4] overflow-hidden mb-4 relative">
+                        <img src="https://pixabay.com/get/g35d3ad94b497cb710664761cb627e5250351582cb9018d5de7089e9c0149303da62b034a4be603dfeaf5466ddd669c43e418dd7cdc5874b3404e164d82351d0c_1280.jpg" alt="Sarah Jenkins, RDH" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-display text-2xl text-darkForest">Sarah Jenkins, RDH</h3>
+                        <span class="text-xs text-emeraldAccent font-semibold uppercase tracking-wider block mb-2">Lead Registered Dental Hygienist</span>
+                        <p class="text-xs text-darkForest/70">Expert in gentle periodontal care, patient education, and professional Zoom! whitening treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials -->
+    <section class="py-24 px-6 bg-white border-t border-borderGray">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Testimonials</span>
+                <h2 class="font-display text-4xl lg:text-5xl text-darkForest mb-4">Patient Testimonials</h2>
+                <p class="text-darkForest/70 text-sm">Read what our valued Vancouver patients have to say about their experience.</p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8" data-aos="fade-up">
+                <!-- Populated by templates -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ & Contact / Booking Section -->
+    <section id="booking" class="py-24 px-6 bg-alabaster border-t border-borderGray">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- FAQ Column -->
+            <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Got Questions?</span>
+                    <h2 class="font-display text-4xl text-darkForest mb-4">Frequently Asked Questions</h2>
+                    <p class="text-darkForest/70 text-sm mb-6">Everything you need to know about visiting Aria Dental Studio in Vancouver.</p>
+                </div>
+
+                <!-- FAQ List -->
+                <div id="faq-list" class="space-y-4">
+                    <!-- Populated by templates -->
+                </div>
+            </div>
+
+            <!-- Booking & Contact Form Column -->
+            <div class="lg:col-span-6 bg-white border border-borderGray p-8" data-aos="fade-left">
+                <span class="text-xs font-mono uppercase tracking-widest text-emeraldAccent mb-2 block">Book Your Visit</span>
+                <h3 class="font-display text-3xl text-darkForest mb-6">Request Appointment</h3>
+
+                <form id="lead-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-1">Full Name</label>
+                        <input type="text" id="lead-name" required class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors text-sm" placeholder="e.g. John Doe">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-1">Phone Number</label>
+                            <input type="tel" id="lead-phone" required class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors text-sm" placeholder="+1 (604) 000-0000">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-1">Email Address</label>
+                            <input type="email" id="lead-email" required class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors text-sm" placeholder="john@example.com">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-1">Preferred Service</label>
+                        <select id="lead-service" class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors text-sm">
+                            <option value="Exam & Cleaning">Comprehensive Exam & Cleaning</option>
+                            <option value="Zoom Whitening">Zoom! Professional Teeth Whitening</option>
+                            <option value="Porcelain Veneers">Custom Porcelain Veneers</option>
+                            <option value="Invisalign">Invisalign Clear Aligners</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-darkForest mb-1">Preferred Date</label>
+                        <input type="date" id="lead-date" required class="w-full p-4 border border-borderGray rounded-none bg-alabaster focus:outline-none focus:border-forest transition-colors text-sm">
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-forest text-white font-semibold rounded-none hover:bg-emeraldAccent transition-colors duration-300 uppercase tracking-wider text-sm">
+                        Submit Appointment Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darkForest text-alabaster py-16 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="md:col-span-2 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-emeraldAccent flex items-center justify-center text-darkForest font-display text-2xl rounded-none">A</div>
+                    <span class="font-display tracking-widest text-2xl" data-field="business_name">Aria Dental Studio</span>
+                </div>
+                <p class="text-sm text-alabaster/70 max-w-md leading-relaxed" data-field="hero_subtext">Experience compassionate and comprehensive dental care right in the heart of West Georgia Street.</p>
+            </div>
+            <div>
+                <h4 class="font-display text-xl tracking-wider mb-4 text-emeraldAccent">Contact Us</h4>
+                <div class="space-y-2 text-sm text-alabaster/80">
+                    <p data-field="address">203-1030 West Georgia Street, Vancouver, BC, Canada</p>
+                    <p data-field="phone">+1 604-568-8686</p>
+                    <p data-field="email">Info@ariadental.com</p>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-display text-xl tracking-wider mb-4 text-emeraldAccent">Hours</h4>
+                <div class="space-y-2 text-sm text-alabaster/80">
+                    <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                    <p>Saturday: 9:00 AM - 4:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-alabaster/50 gap-4">
+            <p>&copy; <span id="current-year">2025</span> Aria Dental Studio. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-emeraldAccent transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-emeraldAccent transition-colors">Terms of Service</a>
+                <a href="admin.html" class="hover:text-emeraldAccent transition-colors">Admin Panel</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Config JSON Script -->
+    <script id="default-config" type="application/json">{"tagline": "Modern dental care in downtown Vancouver", "hero_headline": "Your smile, perfected with advanced Vancouver dentistry", "hero_subtext": "Experience compassionate and comprehensive dental care right in the heart of West Georgia Street. We combine state-of-the-art technology with a gentle touch to keep your smile healthy.", "about_headline": "Why Vancouver Clients Trust Aria Dental Studio", "about_text": "Conveniently located at 1030 West Georgia Street, Aria Dental Studio is dedicated to delivering exceptional dental health and cosmetic transformations. Our experienced clinical team utilizes cutting-edge dental technology to ensure every procedure is comfortable, precise, and tailored to your unique needs. We take pride in serving the vibrant Vancouver community with modern, patient-first dental care.", "stats": [{"value": "12+", "label": "Years in Vancouver, BC"}, {"value": "480+", "label": "Clients Served"}, {"value": "\u2605", "label": "Client Rating"}], "offerings": [{"title": "Comprehensive Dental Exam & Cleaning", "category": "Preventive Care", "price": "C$185", "description": "Thorough professional cleaning and periodontal checkup to maintain optimal oral health. Includes digital imaging and personalized hygiene recommendations."}, {"title": "Zoom! Professional Teeth Whitening", "category": "Cosmetic Dentistry", "price": "C$550", "description": "Brighten your smile by several shades in just one hour with our advanced in-office whitening system. Safe, effective, and designed for minimal sensitivity."}, {"title": "Custom Porcelain Veneers", "category": "Restorative & Cosmetic", "price": "C$1,200", "description": "Transform chipped, stained, or misaligned teeth with ultra-thin, durable porcelain veneers. Crafted for a natural look that seamlessly blends with your smile."}, {"title": "Invisalign Clear Aligners", "category": "Orthodontics", "price": "Custom / Consultation", "description": "Straighten your teeth discreetly and comfortably using custom-molded removable clear aligners. Enjoy a stunning smile without the hassle of traditional metal braces."}], "showcase": [{"title": "Complete Smile Makeover", "tag": "Veneers & Whitening", "subtitle": "Full aesthetic rehabilitation for a radiant, confident Vancouver smile.", "image": "https://pixabay.com/get/gd1369cef656d2ee85588c49f62941c26ee1331dff34ccba9226f3dabe772180ec36bf5d60a1a7dfc20c36ccfc0248e9fa07f72af8b41fb078dde306b4450a96f_1280.jpg"}, {"title": "Gap Closure & Alignment", "tag": "Invisalign", "subtitle": "Corrected spacing and bite alignment over a 9-month treatment plan.", "image": "https://pixabay.com/get/gfe42eeb3db1ff67d738e94d1a20add72238ea4d90eae8154974be4df9da6d258b01b4ff6b985ce14b728966febf1606caf23c459658d180c392d251048df5f53_1280.jpg"}, {"title": "Stain Removal & Whitening", "tag": "Zoom! Whitening", "subtitle": "Eliminated deep coffee and tea staining in a single 60-minute session.", "image": "https://pixabay.com/get/g35d3ad94b497cb710664761cb627e5250351582cb9018d5de7089e9c0149303da62b034a4be603dfeaf5466ddd669c43e418dd7cdc5874b3404e164d82351d0c_1280.jpg"}, {"title": "Restorative Crown & Bridge", "tag": "Restorative", "subtitle": "Replaced damaged molars with high-durability porcelain crowns.", "image": "https://pixabay.com/get/g9b92317b2412c3507c2964149c84847cb419d8ab6595098e88828a691b76ca588d193639090df406645d228daf0763424908172819e100e45b2f29af588ccf01_1280.jpg"}], "testimonials": [{"author": "Chloe MacIntyre", "role": "Graphic Designer", "quote": "Aria Dental Studio made getting veneers an absolute breeze. The downtown Vancouver clinic is stunning, and the staff made me feel completely at ease."}, {"author": "Liam Vance", "role": "Software Engineer", "quote": "Best dental clinic I've been to in BC! Professional, highly skilled dentists, and I never have to wait long for my appointments."}, {"author": "Sophie Laurent", "role": "Marketing Consultant", "quote": "I did my Zoom whitening here before my wedding and the results blew me away. Highly recommend their cosmetic services!"}], "faqs": [{"q": "Do you accept direct billing to insurance plans in BC?", "a": "Yes, we submit claims directly to most major Canadian dental insurance providers on your behalf to make your visit seamless."}, {"q": "Where is your clinic located in Vancouver?", "a": "We are conveniently located at 203-1030 West Georgia Street, right in downtown Vancouver, easily accessible by transit and major roadways."}, {"q": "How do I schedule an initial consultation?", "a": "You can book your appointment online through our website, send us an email at Info@ariadental.com, or call us directly at +1 604-568-8686."}], "translations_alt": {"tagline": "Soins dentaires modernes au centre-ville de Vancouver", "hero_headline": "Votre sourire, parfait gr\u00e2ce \u00e0 la dentisterie moderne de Vancouver", "hero_subtext": "D\u00e9couvrez des soins dentaires empreints de compassion et de professionnalisme en plein c\u0153ur de la rue West Georgia. Nous combinons des technologies de pointe et une approche d\u00e9licate pour pr\u00e9server votre sant\u00e9 bucco-dentaire.", "about_headline": "Pourquoi les clients de Vancouver font confiance \u00e0 Aria Dental Studio", "about_text": "Id\u00e9alement situ\u00e9 au 1030 West Georgia Street, Aria Dental Studio s'engage \u00e0 offrir des soins dentaires exceptionnels et des transformations esth\u00e9tiques remarquables. Notre \u00e9quipe clinique exp\u00e9riment\u00e9e utilise des technologies de pointe pour garantir que chaque intervention soit confortable, pr\u00e9cise et adapt\u00e9e \u00e0 vos besoins. Nous sommes fiers d'offrir \u00e0 la communaut\u00e9 de Vancouver des soins dentaires modernes ax\u00e9s sur le patient.", "offerings_title": "Services et Traitements Principaux", "showcase_title": "Transformations Avant et Apr\u00e8s", "cta_book": "R\u00e9server une consultation"}, "business_name": "Aria Dental Studio", "category": "Dentist", "city": "Vancouver, BC", "country": "Canada", "phone": "+1 604-568-8686", "email": "Info@ariadental.com", "address": "203-1030 West Georgia Street, Vancouver, BC, Canada", "currency": "CAD", "currency_symbol": "C$", "hero_image": "https://pixabay.com/get/g1669dbd6a443c109008e831213db04f80ac0f508f9815fc38329681de60ea900c24181a29fec35819863779245602f6f6dabedb55e66f6f988f47b434283f996_1280.jpg", "about_image": "https://pixabay.com/get/g4aa9469cbdc06772eff06d02b04cb9e0f8cdd7db83ff7341869e43a820fd1ac35966a11a9378185fde07206fe29bc3d252a5e62fee7b2914176f1f69a4e86b5a_1280.jpg", "promo_video": "https://cdn.pixabay.com/video/2019/03/11/21936-322869299_medium.mp4", "offerings_title": "Core Services & Treatments", "showcase_title": "Before & After Transformations", "lang_alt": {"enabled": true, "code": "FR", "name": "French", "rtl": false}}</script>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
